@@ -1,0 +1,15 @@
+{
+  "breeds": [
+    { "id": "shiba",      "name": "시바",   "folder": "shiba" },
+    { "id": "golden",     "name": "골든",   "folder": "golden" },
+    { "id": "pomeranian", "name": "포메",   "folder": "pomeranian" },
+    { "id": "beagle",     "name": "비글",   "folder": "beagle" },
+    { "id": "corgi",      "name": "코기",   "folder": "corgi" },
+    { "id": "poodle",     "name": "푸들",   "folder": "poodle" }
+  ],
+  "stages": [
+    { "id": "baby",  "label": "베이비", "thresholdSeconds": 0 },
+    { "id": "young", "label": "청소년", "thresholdSeconds": 10 },
+    { "id": "adult", "label": "성견",   "thresholdSeconds": 20 }
+  ]
+}
